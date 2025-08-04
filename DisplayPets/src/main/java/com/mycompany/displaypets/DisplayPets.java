@@ -20,7 +20,7 @@ public class DisplayPets {
           System.out.println("\"Hello\"");
           System.out.print("\n");
           System.out.print("World");
-//        int totalPrice = 3+2+1;
+          int totalPrice = 3+2+1;
 //        System.out.println("Total price is: $" + totalPrice);
 //
 //        System.out.println(puppyVariable);
